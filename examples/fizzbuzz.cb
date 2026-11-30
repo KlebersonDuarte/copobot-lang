@@ -1,0 +1,13 @@
+variavel i = 1
+enquanto i <= 15 {
+    se i % 15 == 0 {
+        mostrar("FizzBuzz")
+    } senao se i % 3 == 0 {
+        mostrar("Fizz")
+    } senao se i % 5 == 0 {
+        mostrar("Buzz")
+    } senao {
+        mostrar(texto(i))
+    }
+    i = i + 1
+}
