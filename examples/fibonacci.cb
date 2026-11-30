@@ -1,0 +1,11 @@
+# Sequencia de Fibonacci com recursao
+funcao fib(n) {
+    se n < 2 {
+        retorne n
+    }
+    retorne fib(n - 1) + fib(n - 2)
+}
+
+para i em intervalo(10) {
+    mostrar("fib(" + texto(i) + ") = " + texto(fib(i)))
+}

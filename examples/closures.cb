@@ -1,0 +1,14 @@
+# Funcoes que capturam o ambiente onde foram criadas (closures)
+funcao contador(inicio) {
+    variavel atual = inicio
+    funcao proximo() {
+        atual = atual + 1
+        retorne atual
+    }
+    retorne proximo
+}
+
+variavel c = contador(10)
+mostrar(texto(c()))
+mostrar(texto(c()))
+mostrar(texto(c()))

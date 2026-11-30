@@ -1,0 +1,12 @@
+variavel numeros = [10, 20, 30]
+adicionar(numeros, 40)
+
+variavel soma = 0
+para n em numeros {
+    soma = soma + n
+}
+
+mostrar("Lista: " + texto(numeros))
+mostrar("Tamanho: " + texto(tamanho(numeros)))
+mostrar("Soma: " + texto(soma))
+mostrar("Primeiro: " + texto(numeros[0]))
